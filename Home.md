@@ -12,7 +12,7 @@ pip install django
 
 ```
 django-admin startproject Seal
-
+'DIRS': [os.path.join(BASE_DIR, 'helloworld/templates')],
 ```
 # How to start the server
 ```
