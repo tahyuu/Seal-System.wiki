@@ -52,3 +52,8 @@ LANGUAGE_CODE = 'zh-Hans'
 ```
 ./manage.py startapp TestModel
 ```
+
+### how to save image
+```
+pip install Pillow
+```
