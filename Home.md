@@ -43,3 +43,8 @@ curl http://127.0.0.1:8000/
 LANGUAGE_CODE = 'zh-Hans'
 ```
 #### 
+
+### How to start a new app
+```
+./manage.py startapp TestModel
+```
