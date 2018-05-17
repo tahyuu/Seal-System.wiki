@@ -19,6 +19,13 @@ django-admin startproject Seal
 $ python manage.py makemigrations TestModel  # 让 Django 知道我们在我们的模型有一些变更
 $ python manage.py migrate TestModel   # 创建表结构
 ```
+### How to start a new app
+```
+./manage.py startapp TestModel
+$ python manage.py makemigrations TestModel  # 让 Django 知道我们在我们的模型有一些变更
+$ python manage.py migrate TestModel   # 创建表结构
+```
+
 #### How to start the server
 ```
 #stop the firewall
@@ -44,14 +51,11 @@ curl http://127.0.0.1:8000/
 
 #### show in chinese
 ```
+#-*- coding: UTF-8 -*-
+
 LANGUAGE_CODE = 'zh-Hans'
 ```
 #### 
-
-### How to start a new app
-```
-./manage.py startapp TestModel
-```
 
 ### how to save image
 ```
