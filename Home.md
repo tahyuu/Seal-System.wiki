@@ -14,6 +14,10 @@ pip install django
 django-admin startproject Seal
 # need to update setting for templates
 'DIRS': [os.path.join(BASE_DIR, 'helloworld/templates')],
+
+
+$ python manage.py makemigrations TestModel  # 让 Django 知道我们在我们的模型有一些变更
+$ python manage.py migrate TestModel   # 创建表结构
 ```
 #### How to start the server
 ```
