@@ -58,6 +58,31 @@ LANGUAGE_CODE = 'zh-Hans'
 #### 
 
 ### how to save image
+1. install pillow
 ```
 pip install Pillow
+```
+
+2. URL add as below.
+```python
+from django.conf.urls import url,static
+from django.conf import settings
+from django.contrib import admin
+from django.views.static import serve
+
+urlpatterns = [
+    url(r'^admin/', admin.site.urls),
+    url(r'^media/(?P<path>.*)$', serve, {"document_root": settings.MEDIA_ROOT}),
+  #  url(r'^media/(?P<path>.*)$','django.views.static.serve',{'document.root':settings.STATICFILES_DIRS}),
+]
+
+```
+3. Settings.py as below
+```python
+MEDIA_ROOT=os.path.join(BASE_DIR,"media/")
+############################################3
+#it is very import to add / in this file
+############################################3
+MEDIA_URL=os.path.join('/media/')
+
 ```
