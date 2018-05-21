@@ -6,7 +6,8 @@ yum -y install epel-release
 yum -y install python-pip
 pip install --upgrade pip
 python -m pip install --upgrade pip setuptools
-pip install django
+pip install django-suit-0.2.26
+pip install django-suit
 ```
 #### How to create a project
 
