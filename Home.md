@@ -58,6 +58,11 @@ LANGUAGE_CODE = 'zh-Hans'
 ```
 #### 
 
+### change Inline number
+```
+extra = 0
+```
+
 ### how to save image
 1. install pillow
 ```
